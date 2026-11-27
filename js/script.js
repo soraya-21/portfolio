@@ -217,7 +217,6 @@ loadTranslations(currentLang);
 // Avatar aléatoire
 const avatars = [
     "./assets/images/avatar_soraya_blue_1_portfolio.png",
-    "./assets/images/avatar_soraya_blue_2_portfolio.png",
     "./assets/images/avatar_soraya_blue_portfolio.png",
     "./assets/images/avatar_soraya_portrait_1.png", // casque, code, café
     "./assets/images/avatar_soraya_portrait_2.png", // t-shirt bordeaux, tablette
