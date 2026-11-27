@@ -186,9 +186,49 @@ nav ul a::after { content: ''; position: absolute; left: 0; right: 0; bottom: -6
 nav ul a:hover { color: var(--fg); }
 nav ul a:hover::after { transform: scaleX(1); }
 
-/* "Side Quests" link with its icon */
-nav a.nav-highlight { color: var(--accent2); display: inline-flex; align-items: center; gap: 6px; }
+/* "Side Quests" link, shown as a button */
+nav a.nav-highlight {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 14px;
+    border: 1px solid var(--accent2);
+    border-radius: 999px;
+    background: var(--accent2);
+    color: var(--bg);
+    font-weight: 600;
+    transition: background 0.3s, color 0.3s, border-color 0.3s;
+}
 nav a.nav-highlight svg { width: 16px; height: 16px; }
+nav ul a.nav-highlight::after { display: none; }
+nav ul a.nav-highlight:hover { background: transparent; color: var(--accent2); }
+
+/* --- Back-to-top button (added by js/script.js) --- */
+.back-to-top {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 9000;
+    width: 46px;
+    height: 46px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    border: 1px solid var(--line-strong);
+    background: var(--surface);
+    color: var(--fg);
+    box-shadow: var(--shadow);
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: opacity 0.3s, transform 0.3s, visibility 0.3s, background 0.3s, color 0.3s, border-color 0.3s;
+}
+.back-to-top.is-visible { opacity: 1; visibility: visible; transform: none; }
+.back-to-top:hover { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.back-to-top svg { width: 20px; height: 20px; }
+/* Home page: the companion avatar sits in the same corner, the button goes above it */
+body:has(.mini-avatar--companion) .back-to-top { bottom: 126px; right: 36px; }
 
 /* --- Controls (theme + language) --- */
 .lang-selector { display: flex; align-items: center; gap: 10px; flex: none; }
@@ -720,6 +760,15 @@ footer .copyright { margin-top: 28px; font-size: 0.88rem; color: var(--muted); }
 
     #cv { grid-template-columns: minmax(0, 1fr); padding: 36px 28px; margin: 24px var(--gutter); }
     #cv .cv-buttons { grid-column: 1; grid-row: auto; justify-content: flex-start; margin-top: 16px; }
+}
+
+@media (max-width: 768px) {
+    .back-to-top { right: 14px; bottom: 14px; width: 42px; height: 42px; }
+    body:has(.mini-avatar--companion) .back-to-top { bottom: 86px; right: 16px; }
+}
+
+@media (max-width: 480px) {
+    body:has(.mini-avatar--companion) .back-to-top { bottom: 74px; right: 12px; }
 }
 
 @media (max-width: 560px) {

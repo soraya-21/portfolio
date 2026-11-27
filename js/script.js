@@ -124,6 +124,25 @@ document.addEventListener('DOMContentLoaded', () => {
             customSelectWrapper.classList.remove('open');
         }
     });
+
+    // Back-to-top button: appears once the visitor has scrolled down
+    const backToTop = document.createElement('button');
+    backToTop.type = 'button';
+    backToTop.className = 'back-to-top';
+    backToTop.setAttribute('aria-label', 'Retour en haut de page');
+    backToTop.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>';
+    document.body.appendChild(backToTop);
+
+    const toggleBackToTop = () => {
+        backToTop.classList.toggle('is-visible', window.scrollY > 500);
+    };
+    window.addEventListener('scroll', toggleBackToTop, { passive: true });
+    toggleBackToTop();
+
+    backToTop.addEventListener('click', () => {
+        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+    });
 });
 
 async function loadTranslations(lang) {
