@@ -470,14 +470,14 @@ a.theme-chip { text-decoration: none; }
 
 /* --- Buttons --- */
 .quest-btn {
-    background: var(--accent);
-    color: var(--on-accent);
+    background: var(--gold);
+    color: var(--on-gold);
     border-radius: 999px;
     font-family: var(--font-body);
     font-weight: 600;
     box-shadow: none;
 }
-.quest-btn:hover { background: var(--accent-hover); transform: translateY(-2px); box-shadow: none; filter: none; }
+.quest-btn:hover { background: var(--gold-hover); transform: translateY(-2px); box-shadow: none; filter: none; }
 .quest-btn--outline { background: transparent; border: 1px solid var(--line-strong); color: var(--fg); }
 .quest-btn--outline:hover { background: transparent; border-color: var(--accent); color: var(--accent); }
 .quest-btn--subtle { background: transparent; border: 1px solid var(--line); color: var(--muted); }
@@ -490,9 +490,9 @@ a.theme-chip { text-decoration: none; }
     font-weight: 500;
 }
 .quest-option-btn:hover, .quest-option-btn.active {
-    background: var(--accent);
-    border-color: var(--accent);
-    color: var(--on-accent);
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--on-gold);
     transform: none;
 }
 
@@ -503,9 +503,9 @@ a.theme-chip { text-decoration: none; }
     color: var(--fg);
 }
 .theme-chip:hover {
-    background: var(--accent);
-    border-color: var(--accent);
-    color: var(--on-accent);
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--on-gold);
     transform: none;
     box-shadow: none;
 }

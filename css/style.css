@@ -41,6 +41,10 @@
     --accent-hover: #F7D78F;
     --on-accent: #0B1B36;
     --accent2: #7FB8F5;         /* bleu ciel */
+    --gold: #F2C76E;            /* filled buttons, both themes */
+    --gold-hover: #F7D78F;
+    --on-gold: #0B1B36;
+    --gold-text: #F2C76E;       /* gold used as text/border on the page background */
     --nav-bg: rgba(11, 27, 54, 0.86);
     --overlay: rgba(4, 10, 22, 0.78);
     --shadow: 0 1px 2px rgba(0, 0, 0, 0.25), 0 18px 40px rgba(0, 0, 0, 0.28);
@@ -77,6 +81,10 @@
     --accent-hover: #1A43A3;
     --on-accent: #FFFFFF;
     --accent2: #A86E12;         /* miel, lisible sur blanc */
+    --gold: #E3B04B;
+    --gold-hover: #D49F38;
+    --on-gold: #102A55;
+    --gold-text: #8A6410;       /* darker gold, readable on white */
     --nav-bg: rgba(245, 247, 251, 0.9);
     --overlay: rgba(16, 42, 85, 0.55);
     --shadow: 0 1px 2px rgba(16, 42, 85, 0.06), 0 18px 40px rgba(16, 42, 85, 0.1);
@@ -192,16 +200,16 @@ nav a.nav-highlight {
     align-items: center;
     gap: 6px;
     padding: 7px 14px;
-    border: 1px solid var(--accent2);
+    border: 1px solid var(--gold);
     border-radius: 999px;
-    background: var(--accent2);
-    color: var(--bg);
+    background: var(--gold);
+    color: var(--on-gold);
     font-weight: 600;
     transition: background 0.3s, color 0.3s, border-color 0.3s;
 }
 nav a.nav-highlight svg { width: 16px; height: 16px; }
 nav ul a.nav-highlight::after { display: none; }
-nav ul a.nav-highlight:hover { background: transparent; color: var(--accent2); }
+nav ul a.nav-highlight:hover { background: transparent; color: var(--gold-text); }
 
 /* --- Back-to-top button (added by js/script.js) --- */
 .back-to-top {
@@ -225,7 +233,7 @@ nav ul a.nav-highlight:hover { background: transparent; color: var(--accent2); }
     transition: opacity 0.3s, transform 0.3s, visibility 0.3s, background 0.3s, color 0.3s, border-color 0.3s;
 }
 .back-to-top.is-visible { opacity: 1; visibility: visible; transform: none; }
-.back-to-top:hover { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.back-to-top:hover { background: var(--gold); border-color: var(--gold); color: var(--on-gold); }
 .back-to-top svg { width: 20px; height: 20px; }
 /* Home page: the companion avatar sits in the same corner, the button goes above it */
 body:has(.mini-avatar--companion) .back-to-top { bottom: 126px; right: 36px; }
@@ -469,8 +477,8 @@ h4 { font-family: var(--font-head); font-weight: 400; }
 .btn:hover { transform: translateY(-2px); }
 .btn svg { width: 18px; height: 18px; }
 
-.btn-primary, .btn-download { background: var(--accent); color: var(--on-accent); }
-.btn-primary:hover, .btn-download:hover { background: var(--accent-hover); }
+.btn-primary, .btn-download { background: var(--gold); color: var(--on-gold); }
+.btn-primary:hover, .btn-download:hover { background: var(--gold-hover); }
 
 .btn-preview { background: transparent; color: var(--fg); border-color: var(--line-strong); }
 .btn-preview:hover { border-color: var(--accent); color: var(--accent); }
