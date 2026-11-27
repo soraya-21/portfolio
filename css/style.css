@@ -657,7 +657,7 @@ h4 { font-family: var(--font-head); font-weight: 400; }
 
 /* "See more" text, from the data-after attribute */
 .project-card::after {
-    content: attr(data-after) "  →";
+    content: attr(data-after);   /* the translated text already ends with an arrow */
     position: absolute;
     left: 28px;
     bottom: 24px;
