@@ -67,6 +67,25 @@
         "tech_label": "Technologies : ",
         "list": [
             { 
+                "title": "Chatbot RAG - Droits humains", 
+                "short": "Chatbot qui répond aux questions sur les droits humains à partir d'un corpus de textes juridiques.", 
+                "desc": "Système RAG (Retrieval-Augmented Generation) : les documents du corpus (PDF, DOCX, TXT, MD) sont découpés et indexés dans ChromaDB, puis les extraits pertinents sont injectés dans le prompt d'un modèle Qwen exécuté en local. Backend FastAPI et interface web ; le chatbot répond en français et en anglais.", 
+                "tech": "Python, FastAPI, ChromaDB, Qwen (Hugging Face), LangChain, RAG", 
+                "images": ["./assets/images/chatbot_rag_accueil.png", "./assets/images/chatbot_rag_droit_au_travail.png", "./assets/images/chatbot_rag_etranger_en_france.png"] 
+            },
+            { 
+                "title": "Smart Journal - Journal intelligent", 
+                "short": "Journal quotidien où l'IA analyse l'humeur et dégage des tendances sur le bien-être.", 
+                "desc": "Chaque entrée est analysée automatiquement par Google Gemini (score d'humeur, émotions, thèmes) grâce à des tâches asynchrones Celery. Un dashboard montre l'évolution de l'humeur, les thèmes récurrents et une synthèse hebdomadaire générée par l'IA. Authentification JWT et Google, application installable (PWA) avec rappel quotidien par notification push.", 
+                "tech": "Django REST Framework, PostgreSQL, Celery, Redis, Google Gemini, React, TypeScript, Docker"
+            },
+            { 
+                "title": "Prédiction des dépenses liées à l'addiction au jeu", 
+                "short": "Modèle qui prédit la dépense mensuelle d'un joueur à partir de son profil d'addiction.", 
+                "desc": "Étude de cas sur 1 000 joueurs et 27 variables (heures de jeu, niveau d'addiction, sommeil, isolement social…). Analyse exploratoire, transformation logarithmique de la cible, encodages et feature engineering, puis comparaison régression linéaire, Random Forest et XGBoost. Modèle retenu : Random Forest optimisé (R² = 0,58, erreur moyenne de 49 $), utilisé pour repérer les profils « Whales » qui dépensent le plus.", 
+                "tech": "Python, pandas, scikit-learn, XGBoost, Matplotlib, Seaborn"
+            },
+            { 
                 "title": "Champions League Stats", 
                 "short": "Analyse et comparaisons des stats des joueurs par équipe, pays, league...", 
                 "desc": "Analyse détaillée des performances des joueurs et équipes en Ligue des Champions, avec visualisations et comparaisons avancées.", 

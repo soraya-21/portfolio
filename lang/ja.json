@@ -63,6 +63,25 @@
         "tech_label": "使用技術：",
         "list": [
             { 
+                "title": "RAGチャットボット - 人権", 
+                "short": "法律文書のコーパスをもとに、人権に関する質問に答えるチャットボット。", 
+                "desc": "RAG（検索拡張生成）システム：コーパスの文書（PDF、DOCX、TXT、MD）を分割してChromaDBにインデックス化し、関連する抜粋をローカルで動作するQwenモデルのプロンプトに組み込みます。FastAPIのバックエンドとWebインターフェースを備え、フランス語と英語で回答します。", 
+                "tech": "Python, FastAPI, ChromaDB, Qwen (Hugging Face), LangChain, RAG", 
+                "images": ["./assets/images/chatbot_rag_accueil.png", "./assets/images/chatbot_rag_droit_au_travail.png", "./assets/images/chatbot_rag_etranger_en_france.png"] 
+            },
+            { 
+                "title": "Smart Journal - AI日記", 
+                "short": "AIが気分を分析し、心の健康の傾向を見つける日記アプリ。", 
+                "desc": "各エントリーはCeleryの非同期タスクを通じてGoogle Geminiで自動分析されます（気分スコア、感情、テーマ）。ダッシュボードで気分の推移、繰り返し現れるテーマ、AIが作成する週間まとめを確認できます。JWTとGoogleによる認証、毎日のプッシュ通知リマインダー付きのインストール可能なアプリ（PWA）。", 
+                "tech": "Django REST Framework, PostgreSQL, Celery, Redis, Google Gemini, React, TypeScript, Docker"
+            },
+            { 
+                "title": "ゲーム依存による支出の予測", 
+                "short": "依存プロファイルからプレイヤーの月間支出を予測するモデル。", 
+                "desc": "1,000人のプレイヤーと27の変数（プレイ時間、依存レベル、睡眠、社会的孤立など）を対象としたケーススタディ。探索的分析、目的変数の対数変換、エンコーディングと特徴量エンジニアリングを行い、線形回帰、ランダムフォレスト、XGBoostを比較しました。採用モデル：チューニング済みランダムフォレスト（R² = 0.58、平均誤差49ドル）。最も支出の多い「Whale」プロファイルの特定に活用。", 
+                "tech": "Python, pandas, scikit-learn, XGBoost, Matplotlib, Seaborn"
+            },
+            { 
                 "title": "Champions League Stats", 
                 "short": "チーム、国、リーグごとの選手の統計分析と比較...", 
                 "desc": "チャンピオンズリーグにおける選手とチームのパフォーマンスの詳細な分析、高度な可視化と比較。", 

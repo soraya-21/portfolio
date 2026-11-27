@@ -67,6 +67,25 @@
         "tech_label": "Technologies: ",
         "list": [
             { 
+                "title": "RAG Chatbot - Human Rights", 
+                "short": "Chatbot that answers questions about human rights from a corpus of legal texts.", 
+                "desc": "RAG (Retrieval-Augmented Generation) system: corpus documents (PDF, DOCX, TXT, MD) are chunked and indexed in ChromaDB, then the most relevant passages are injected into the prompt of a Qwen model running locally. FastAPI backend and web interface; the chatbot answers in French and English.", 
+                "tech": "Python, FastAPI, ChromaDB, Qwen (Hugging Face), LangChain, RAG", 
+                "images": ["./assets/images/chatbot_rag_accueil.png", "./assets/images/chatbot_rag_droit_au_travail.png", "./assets/images/chatbot_rag_etranger_en_france.png"] 
+            },
+            { 
+                "title": "Smart Journal - AI-powered diary", 
+                "short": "Daily journal where AI analyses mood and surfaces well-being trends.", 
+                "desc": "Each entry is analysed automatically by Google Gemini (mood score, emotions, topics) through asynchronous Celery tasks. A dashboard shows mood over time, recurring topics and an AI-generated weekly summary. JWT and Google sign-in, installable app (PWA) with a daily push-notification reminder.", 
+                "tech": "Django REST Framework, PostgreSQL, Celery, Redis, Google Gemini, React, TypeScript, Docker"
+            },
+            { 
+                "title": "Gaming addiction spending prediction", 
+                "short": "Model that predicts a player's monthly spending from their addiction profile.", 
+                "desc": "Case study on 1,000 players and 27 variables (gaming hours, addiction level, sleep, social isolation…). Exploratory analysis, log transform of the target, encodings and feature engineering, then a comparison of linear regression, Random Forest and XGBoost. Selected model: tuned Random Forest (R² = 0.58, mean error of $49), used to spot the highest-spending \"Whale\" profiles.", 
+                "tech": "Python, pandas, scikit-learn, XGBoost, Matplotlib, Seaborn"
+            },
+            { 
                 "title": "Champions League Stats", 
                 "short": "Analysis and comparison of player stats by team, country, league...", 
                 "desc": "Detailed analysis of player and team performances in the Champions League, with advanced visualizations and comparisons.", 

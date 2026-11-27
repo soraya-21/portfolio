@@ -63,6 +63,25 @@
         "tech_label": "기술: ",
         "list": [
             { 
+                "title": "RAG 챗봇 - 인권", 
+                "short": "법률 문서 코퍼스를 바탕으로 인권에 관한 질문에 답하는 챗봇.", 
+                "desc": "RAG(검색 증강 생성) 시스템: 코퍼스 문서(PDF, DOCX, TXT, MD)를 분할해 ChromaDB에 색인하고, 관련 발췌문을 로컬에서 실행되는 Qwen 모델의 프롬프트에 넣습니다. FastAPI 백엔드와 웹 인터페이스를 갖추었으며 프랑스어와 영어로 답변합니다.", 
+                "tech": "Python, FastAPI, ChromaDB, Qwen (Hugging Face), LangChain, RAG", 
+                "images": ["./assets/images/chatbot_rag_accueil.png", "./assets/images/chatbot_rag_droit_au_travail.png", "./assets/images/chatbot_rag_etranger_en_france.png"] 
+            },
+            { 
+                "title": "Smart Journal - AI 일기", 
+                "short": "AI가 기분을 분석하고 웰빙 경향을 찾아 주는 일기 앱.", 
+                "desc": "각 항목은 Celery 비동기 작업을 통해 Google Gemini가 자동으로 분석합니다(기분 점수, 감정, 주제). 대시보드에서 기분 변화, 반복되는 주제, AI가 작성한 주간 요약을 볼 수 있습니다. JWT 및 Google 로그인, 매일 푸시 알림을 보내는 설치형 앱(PWA).", 
+                "tech": "Django REST Framework, PostgreSQL, Celery, Redis, Google Gemini, React, TypeScript, Docker"
+            },
+            { 
+                "title": "게임 중독 관련 지출 예측", 
+                "short": "중독 프로필로 플레이어의 월간 지출을 예측하는 모델.", 
+                "desc": "플레이어 1,000명과 변수 27개(게임 시간, 중독 수준, 수면, 사회적 고립 등)를 다룬 사례 연구. 탐색적 분석, 목표 변수의 로그 변환, 인코딩과 특성 공학을 거쳐 선형 회귀, 랜덤 포레스트, XGBoost를 비교했습니다. 최종 모델: 튜닝한 랜덤 포레스트(R² = 0.58, 평균 오차 49달러)로, 지출이 가장 많은 \"Whale\" 프로필을 찾는 데 사용됩니다.", 
+                "tech": "Python, pandas, scikit-learn, XGBoost, Matplotlib, Seaborn"
+            },
+            { 
                 "title": "Champions League Stats", 
                 "short": "팀, 국가, 리그별 선수 통계 분석 및 비교...", 
                 "desc": "챔피언스 리그 선수 및 팀 성과에 대한 상세 분석, 고급 시각화 및 비교.", 

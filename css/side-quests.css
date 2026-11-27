@@ -410,3 +410,127 @@ a.theme-chip { text-decoration: none; }
     #quest-puzzle .quest-input-area { padding: 15px 5px; }
     #puzzle-grid { width: 100%; }
 }
+
+
+/* ==========================================================================
+   10. THÈME « MARINE »
+   Overrides the rules above so the Side Quests page matches the new
+   home page: flat surfaces, thin borders, pill buttons, DM Serif titles,
+   text on the accent always uses --on-accent (accent is yellow in dark).
+   ========================================================================== */
+
+.page-title { text-align: center; }
+.page-subtitle { color: var(--muted); }
+.quest-section-title { margin-top: 72px; }
+
+/* --- Cards --- */
+.quest-grid { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; }
+.quest-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    padding: 36px 28px;
+    box-shadow: none;
+}
+.quest-card::after { display: none; }
+.quest-card:hover,
+[data-theme="light"] .quest-card:hover {
+    transform: translateY(-3px);
+    background: var(--surface);
+    border-color: var(--line-strong);
+    box-shadow: var(--shadow);
+}
+.quest-card--full { margin-bottom: 20px; }
+
+.quest-title {
+    font-family: var(--font-head);
+    font-size: 1.75rem;
+    font-weight: 400;
+    color: var(--fg);
+    text-shadow: none;
+}
+.quest-desc { color: var(--muted); }
+
+/* --- Input area & fields --- */
+.quest-input-area,
+[data-theme="light"] .quest-input-area {
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+}
+.quest-input,
+[data-theme="light"] .quest-input {
+    font-family: var(--font-body);
+    background: var(--surface);
+    border: 1px solid var(--line-strong);
+    border-radius: 12px;
+    color: var(--fg);
+}
+.quest-input:focus { border-color: var(--accent); background: var(--surface); transform: none; }
+
+/* --- Buttons --- */
+.quest-btn {
+    background: var(--accent);
+    color: var(--on-accent);
+    border-radius: 999px;
+    font-family: var(--font-body);
+    font-weight: 600;
+    box-shadow: none;
+}
+.quest-btn:hover { background: var(--accent-hover); transform: translateY(-2px); box-shadow: none; filter: none; }
+.quest-btn--outline { background: transparent; border: 1px solid var(--line-strong); color: var(--fg); }
+.quest-btn--outline:hover { background: transparent; border-color: var(--accent); color: var(--accent); }
+.quest-btn--subtle { background: transparent; border: 1px solid var(--line); color: var(--muted); }
+.quest-btn--subtle:hover { background: transparent; color: var(--fg); }
+
+.quest-option-btn {
+    border: 1px solid var(--line-strong);
+    color: var(--fg);
+    font-family: var(--font-body);
+    font-weight: 500;
+}
+.quest-option-btn:hover, .quest-option-btn.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--on-accent);
+    transform: none;
+}
+
+.theme-chip {
+    background: transparent;
+    border: 1px solid var(--line-strong);
+    border-radius: 999px;
+    color: var(--fg);
+}
+.theme-chip:hover {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--on-accent);
+    transform: none;
+    box-shadow: none;
+}
+
+/* --- Result box --- */
+.quest-result {
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--accent2);
+    border-radius: 12px;
+}
+
+/* --- Games --- */
+.ws-cell { border-color: rgba(16, 42, 85, 0.25); color: #102A55; }
+.ws-cell:hover { background: #E6EEFB; }
+.ws-cell.selected { background: var(--accent); color: var(--on-accent); }
+#ws-words h5 { font-family: var(--font-head); font-size: 1.1rem; font-weight: 400; color: var(--fg); }
+#puzzle-preview { border: 1px solid var(--line-strong); }
+.puzzle-thumb:hover, .puzzle-thumb.active { border-color: var(--accent); }
+.nasa-loading { background: var(--bg); border: 1px solid var(--line); }
+
+/* --- Footer of the Side Quests page --- */
+footer p.copyright { margin-top: 12px; }
+
+@media (max-width: 600px) {
+    .quest-grid { grid-template-columns: minmax(0, 1fr); }
+    #quest-puzzle { margin-left: 0; margin-right: 0; }
+}

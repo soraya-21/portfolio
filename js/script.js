@@ -6,16 +6,17 @@ let translations = {};
 const themeBtn = document.getElementById('theme-toggle');
 const htmlElement = document.documentElement;
 let currentTheme = localStorage.getItem('theme') || 'dark';
-let particleColor = 'rgba(74, 144, 226, 0.8)';
-let particleLineColor = '74, 144, 226';
+let particleColor = 'rgba(127, 184, 245, 0.35)';
+let particleLineColor = '127, 184, 245';
 
+// Thème « Marine » : particules discrètes, bleu ciel (sombre) / bleu roi (clair)
 function updateParticleColor(theme) {
     if (theme === 'light') {
-        particleColor = 'rgba(121, 145, 197, 0.6)';
-        particleLineColor = '37, 99, 235';
+        particleColor = 'rgba(31, 79, 191, 0.22)';
+        particleLineColor = '31, 79, 191';
     } else {
-        particleColor = 'rgba(19, 48, 77, 0.8)';
-        particleLineColor = '74, 144, 226';
+        particleColor = 'rgba(127, 184, 245, 0.35)';
+        particleLineColor = '127, 184, 245';
     }
 }
 
@@ -199,6 +200,12 @@ const avatars = [
     "./assets/images/avatar_soraya_blue_1_portfolio.png",
     "./assets/images/avatar_soraya_blue_2_portfolio.png",
     "./assets/images/avatar_soraya_blue_portfolio.png",
+    "./assets/images/avatar_soraya_portrait_1.png", // casque, code, café
+    "./assets/images/avatar_soraya_portrait_2.png", // t-shirt bordeaux, tablette
+    "./assets/images/avatar_soraya_portrait_3.png", // lecture au salon
+    "./assets/images/avatar_soraya_portrait_4.png", // manette, ambiance violette
+    "./assets/images/avatar_soraya_portrait_5.png", // blazer, bibliothèque
+    "./assets/images/avatar_soraya_portrait_6.png", // lunettes de soleil, bougies
 ];
 const imgAvatar = document.getElementById("profile-avatar");
 

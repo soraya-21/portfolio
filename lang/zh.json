@@ -63,6 +63,25 @@
         "tech_label": "技术：",
         "list": [
             { 
+                "title": "RAG 聊天机器人 - 人权", 
+                "short": "基于法律文本语料库回答人权相关问题的聊天机器人。", 
+                "desc": "RAG（检索增强生成）系统：语料库文档（PDF、DOCX、TXT、MD）经切分后索引到 ChromaDB，再将最相关的片段注入本地运行的 Qwen 模型的提示词中。配有 FastAPI 后端和网页界面，可用法语和英语回答。", 
+                "tech": "Python, FastAPI, ChromaDB, Qwen (Hugging Face), LangChain, RAG", 
+                "images": ["./assets/images/chatbot_rag_accueil.png", "./assets/images/chatbot_rag_droit_au_travail.png", "./assets/images/chatbot_rag_etranger_en_france.png"] 
+            },
+            { 
+                "title": "Smart Journal - 智能日记", 
+                "short": "由 AI 分析情绪并发现身心健康趋势的日记应用。", 
+                "desc": "每条日记都会通过 Celery 异步任务由 Google Gemini 自动分析（情绪分数、情感、主题）。仪表盘展示情绪变化、反复出现的主题以及 AI 生成的每周总结。支持 JWT 和 Google 登录，可安装应用（PWA），每天推送提醒。", 
+                "tech": "Django REST Framework, PostgreSQL, Celery, Redis, Google Gemini, React, TypeScript, Docker"
+            },
+            { 
+                "title": "游戏成瘾消费预测", 
+                "short": "根据成瘾特征预测玩家每月游戏消费的模型。", 
+                "desc": "针对 1,000 名玩家和 27 个变量（游戏时长、成瘾程度、睡眠、社交孤立等）的案例研究。进行探索性分析、目标变量对数变换、编码和特征工程，并比较线性回归、随机森林和 XGBoost。最终模型：调优后的随机森林（R² = 0.58，平均误差 49 美元），用于识别消费最高的「Whale」玩家。", 
+                "tech": "Python, pandas, scikit-learn, XGBoost, Matplotlib, Seaborn"
+            },
+            { 
                 "title": "Champions League Stats", 
                 "short": "按球队、国家、联赛等分析和比较球员统计数据...", 
                 "desc": "详细分析冠军联赛中球员和球队的表现，包括高级可视化和比较。", 

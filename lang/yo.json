@@ -63,6 +63,25 @@
         "tech_label": "Awọn imọ-ẹrọ: ",
         "list": [
             { 
+                "title": "Chatbot RAG - Ẹ̀tọ́ Ọmọnìyàn", 
+                "short": "Chatbot tó ń dáhùn àwọn ìbéèrè nípa ẹ̀tọ́ ọmọnìyàn láti inú àkójọ àwọn ìwé òfin.", 
+                "desc": "Ètò RAG (Retrieval-Augmented Generation): a pín àwọn ìwé inú àkójọ (PDF, DOCX, TXT, MD) sí wẹ́wẹ́, a sì tọ́jú wọn sínú ChromaDB; lẹ́yìn náà a fi àwọn àyọkà tó bá ìbéèrè mu sínú prompt àwòṣe Qwen tó ń ṣiṣẹ́ lórí kọ̀ǹpútà. Backend FastAPI àti ojú-ìwé wẹ́ẹ̀bù; chatbot náà ń dáhùn ní èdè Faransé àti Gẹ̀ẹ́sì.", 
+                "tech": "Python, FastAPI, ChromaDB, Qwen (Hugging Face), LangChain, RAG", 
+                "images": ["./assets/images/chatbot_rag_accueil.png", "./assets/images/chatbot_rag_droit_au_travail.png", "./assets/images/chatbot_rag_etranger_en_france.png"] 
+            },
+            { 
+                "title": "Smart Journal - Ìwé-ìrántí olóye", 
+                "short": "Ìwé-ìrántí ojoojúmọ́ tí AI ti ń ṣe àyẹ̀wò ìṣesí, tó sì ń fi àwọn àṣà ìlera ọkàn hàn.", 
+                "desc": "Google Gemini ń ṣe àyẹ̀wò ìkọ̀wé kọ̀ọ̀kan fúnra rẹ̀ (ìdíwọ̀n ìṣesí, ìmọ̀lára, àwọn àkòrí) nípasẹ̀ àwọn iṣẹ́ Celery. Dashboard ń fi bí ìṣesí ṣe ń yí padà hàn, àwọn àkòrí tó máa ń padà wá, àti àkópọ̀ ọ̀sẹ̀ tí AI kọ. Ìwọlé pẹ̀lú JWT àti Google, ohun èlò tí a lè fi sórí ẹ̀rọ (PWA) pẹ̀lú ìránnilétí ojoojúmọ́.", 
+                "tech": "Django REST Framework, PostgreSQL, Celery, Redis, Google Gemini, React, TypeScript, Docker"
+            },
+            { 
+                "title": "Àsọtẹ́lẹ̀ ìnáwó tó jẹ mọ́ àṣejù eré", 
+                "short": "Àwòṣe tó ń sọ tẹ́lẹ̀ iye tí olùṣeré yóò ná lóṣù láti inú ìwà àṣejù rẹ̀.", 
+                "desc": "Ìwádìí lórí olùṣeré 1,000 àti àwọn àyípadà 27 (wákàtí eré, ìpele àṣejù, oorun, ìdáwà…). Àyẹ̀wò dátà, ìyípadà logarithm ti àfojúsùn, encoding àti feature engineering, lẹ́yìn náà a fi linear regression, Random Forest àti XGBoost wéra. Àwòṣe tí a yàn: Random Forest tí a tún ṣe (R² = 0.58, àṣìṣe àpapọ̀ $49), tí a ń lò láti dá àwọn \"Whales\" tó ń náwó jù lọ mọ̀.", 
+                "tech": "Python, pandas, scikit-learn, XGBoost, Matplotlib, Seaborn"
+            },
+            { 
                 "title": "Champions League Stats", 
                 "short": "Itupalẹ ati lafiwe ti awọn iṣiro ẹrọ orin nipasẹ ẹgbẹ, orilẹ-ede, Ajumọṣe...", 
                 "desc": "Itupalẹ alaye ti iṣẹ ẹrọ orin ati ẹgbẹ ni Champions League, iworan ilọsiwaju ati lafiwe.", 
